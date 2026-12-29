@@ -70,7 +70,7 @@ Add your actual SkillLink application screenshots in the `screenshots/` folder.
 
 ### 1. Home Page
 
-![SkillLink Home Page](screenshots/home-page.png)
+![SkillLink Home Page](<Screenshot (161) - Copy.png>)
 
 ### 2. User Registration
 
