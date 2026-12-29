@@ -78,15 +78,15 @@ Add your actual SkillLink application screenshots in the `screenshots/` folder.
 
 ### 3. Login Page
 
-![SkillLink Login](screenshots/login.png)
+![SkillLink Login](Screenshot 169.png)
 
 ### 4. Provider Search Results
 
-![SkillLink Provider Search](screenshots/provider-search.png)
+![SkillLink Provider Search](screenshots 164.png)
 
 ### 5. User Profile
 
-![SkillLink User Profile](screenshots/user-profile.png)
+![SkillLink User Profile](screenshots 168.png)
 
 ---
 
