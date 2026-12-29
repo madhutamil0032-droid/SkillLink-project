@@ -1,4 +1,4 @@
-# 🌐 SkillLink – Local Services, Connected
+# 🌐 SkillLink – Local Connecting Services
 
 <div align="center">
 
